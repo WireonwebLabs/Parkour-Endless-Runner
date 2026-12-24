@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Parkour-Endless-Runner?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Parkour-Endless-Runner/total?style=flat-square" alt="Downloads" /></p>
 
-**Parkour** — Jump, flip, slide and vault through neon cities in a high-speed endless runner.
+**Parkour** — ネオンシティを高速で走り、跳び、滑り、壁を越えるエンドランナー。
 
-[**⬇ Download Parkour APK**](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases/download/v15/Parkour-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/parkour)
+[**⬇ Parkour APK をダウンロード**](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases/download/v15/Parkour-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/parkour)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Parkour banner" />
@@ -22,12 +22,12 @@
 
 ## 主な機能
 
-- **Smooth Controls:** responsive, intuitive touch mechanics for fluid movement.
-- **Vibrant Graphics:** detailed neon cityscapes with dynamic, glowing environments.
-- **Acrobatic Mechanics:** wall runs, timed flips and tactical parkour stunts.
-- **Progressive Difficulty:** endless stages that scale in speed and complexity.
-- **Multiple Game Modes:** distinct match types and timing challenges.
-- **Regular Content Updates:** new cyber cities and character profiles.
+- **滑らかな操作：** 直感的なタッチ操作で流れるような動き。
+- **鮮やかなグラフィック：** 光り輝くネオンの都市景観。
+- **アクロバット：** 壁走り、タイミング付きフリップ、パルクール技。
+- **段階的な難易度：** 進行に合わせて速度と複雑さが増す無限ステージ。
+- **複数のモード：** 異なる対戦形式とタイミングチャレンジ。
+- **定期的な更新：** 新たなサイバーシティとキャラクター。
 
 ## インストール方法
 
@@ -40,4 +40,4 @@
 
 開発 [WireonwebLabs](https://wireonweblabs.netlify.app) · サポート: wireonweblabs@gmail.com
 
-<sub>キーワード: parkour, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>キーワード: parkour, エンドレスランナー, ランニングゲーム, android ゲーム, モバイルゲーム, apk ダウンロード</sub>

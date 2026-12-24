@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Parkour-Endless-Runner?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Parkour-Endless-Runner/total?style=flat-square" alt="Downloads" /></p>
 
-**Parkour** — Jump, flip, slide and vault through neon cities in a high-speed endless runner.
+**Parkour** — Salta, fai flip, scivola e supera città neon ad alta velocità.
 
-[**⬇ Download Parkour APK**](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases/download/v15/Parkour-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases) · [Sito web](https://wireonweblabs.netlify.app/app/parkour)
+[**⬇ Scarica Parkour APK**](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases/download/v15/Parkour-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases) · [Sito web](https://wireonweblabs.netlify.app/app/parkour)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Parkour banner" />
@@ -22,12 +22,12 @@
 
 ## Funzionalità
 
-- **Smooth Controls:** responsive, intuitive touch mechanics for fluid movement.
-- **Vibrant Graphics:** detailed neon cityscapes with dynamic, glowing environments.
-- **Acrobatic Mechanics:** wall runs, timed flips and tactical parkour stunts.
-- **Progressive Difficulty:** endless stages that scale in speed and complexity.
-- **Multiple Game Modes:** distinct match types and timing challenges.
-- **Regular Content Updates:** new cyber cities and character profiles.
+- **Controlli fluidi:** meccaniche touch intuitive per movimenti agili.
+- **Grafica vivace:** scenari urbani neon dettagliati con ambienti luminosi dinamici.
+- **Meccaniche acrobatiche:** corse sui muri, flip cronometrati e acrobazie parkour.
+- **Difficoltà progressiva:** livelli infiniti che aumentano velocità e complessità.
+- **Più modalità:** tipi di partita distinti e sfide a tempo.
+- **Aggiornamenti regolari:** nuove città cyber e profili dei personaggi.
 
 ## Come installare
 
@@ -40,4 +40,4 @@
 
 Creato da [WireonwebLabs](https://wireonweblabs.netlify.app) · Supporto: wireonweblabs@gmail.com
 
-<sub>Parole chiave: parkour, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Parole chiave: parkour, endless runner, giochi di corsa, giochi android, giochi mobili, scaricare apk</sub>

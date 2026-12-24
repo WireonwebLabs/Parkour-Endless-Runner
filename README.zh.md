@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Parkour-Endless-Runner?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Parkour-Endless-Runner/total?style=flat-square" alt="Downloads" /></p>
 
-**Parkour** — Jump, flip, slide and vault through neon cities in a high-speed endless runner.
+**Parkour** — 在霓虹城市中高速奔跑、跳跃、翻转与飞跃障碍。
 
-[**⬇ Download Parkour APK**](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases/download/v15/Parkour-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases) · [官方网站](https://wireonweblabs.netlify.app/app/parkour)
+[**⬇ 下载 Parkour APK**](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases/download/v15/Parkour-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Parkour-Endless-Runner/releases) · [官方网站](https://wireonweblabs.netlify.app/app/parkour)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Parkour banner" />
@@ -22,12 +22,12 @@
 
 ## 功能亮点
 
-- **Smooth Controls:** responsive, intuitive touch mechanics for fluid movement.
-- **Vibrant Graphics:** detailed neon cityscapes with dynamic, glowing environments.
-- **Acrobatic Mechanics:** wall runs, timed flips and tactical parkour stunts.
-- **Progressive Difficulty:** endless stages that scale in speed and complexity.
-- **Multiple Game Modes:** distinct match types and timing challenges.
-- **Regular Content Updates:** new cyber cities and character profiles.
+- **顺滑操控：** 直观灵敏的触控操作，动作流畅。
+- **绚丽画面：** 细节丰富的霓虹城景与动态发光环境。
+- **特技机制：** 跑墙、定时翻转与战术跑酷动作。
+- **渐进难度：** 无尽关卡随进度提升速度与复杂度。
+- **多种模式：** 不同赛制与计时挑战。
+- **定期更新：** 新增赛博城市与角色形象。
 
 ## 安装方法
 
@@ -40,4 +40,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: parkour, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: parkour, 无尽跑酷, 跑酷游戏, 安卓游戏, 手机游戏, apk 下载</sub>
